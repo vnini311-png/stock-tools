@@ -85,7 +85,7 @@
 <body>
 <div class="toolbar">
   <a class="backbtn" href="../index.html">&#8592; 返回工具列</a>
-  <div class="ttl">成交值排行榜 Dashboard<span class="sub">台股 2026/12/02 ・ 美股 2026/11/30 ・ Top 30 ・ 含較前日變化</span></div>
+  <div class="ttl">成交值排行榜 Dashboard<span class="sub">台股 2026/12/02 ・ 美股 2026/12/02 ・ Top 30 ・ 含較前日變化</span></div>
   <div class="tabs">
     <button class="tab active" data-mk="tw"><span class="d" style="background:var(--tw)"></span>台股</button>
     <button class="tab" data-mk="us"><span class="d" style="background:var(--us)"></span>美股</button>
@@ -147,11 +147,11 @@
       <div class="rticks" id="raceTicks"></div>
     </div>
     <div class="racearea" id="raceArea"></div>
-    <div class="racehint">拖動上方滑桿即可沿時間軸檢視名次變化；柱長 = 當日成交值，顏色 = 產業。台股 11/25→12/02（6 日）、美股 11/20→11/30（6 日）。</div>
+    <div class="racehint">拖動上方滑桿即可沿時間軸檢視名次變化；柱長 = 當日成交值，顏色 = 產業。台股 11/25→12/02（6 日）、美股 11/24→12/02（6 日）。</div>
   </div>
 </div>
 
-<div class="foot">資料來源：上班族型交易者 APP・成交值排行榜。台股基準 2026-11-25，美股基準 2026-11-20。</div>
+<div class="foot">資料來源：上班族型交易者 APP・成交值排行榜。台股基準 2026-11-25，美股基準 2026-11-24。</div>
 
 <script>
 // 每日快照：要新增一天，於對應市場物件加一筆 "YYYY/MM/DD":[ [名稱,代號,產業,成交值], ... ]
@@ -231,30 +231,6 @@ const TW_DAILY={
  ]
 };
 const US_DAILY={
- "2026/11/20":[
- ["輝達","NVDA","GPU/CPU",795.1],["Anthropic PBC","ANT","科技",356],["美光科技","MU","記憶體",353.3],
- ["超微半導體","AMD","GPU/CPU",298.3],["蘋果","AAPL","終端裝置",276.4],["微軟","MSFT","M7、AI雲端",228.7],
- ["亞馬遜","AMZN","M7、AI雲端",183.5],["博通","AVGO","半導體",183],["特斯拉","TSLA","電動車",159.9],
- ["SpaceX","SPCX","太空",159.2],["Alphabet","GOOGL","M7、AI雲端",154.7],["Meta","META","M7、AI雲端",144.1],
- ["台積電ADR","TSM","半導體",118.8],["英特爾","INTC","半導體",107],["Alphabet","GOOG","M7、AI雲端",101.5],
- ["SanDisk","SNDK","記憶體",101.3],["沃爾瑪","WMT","零售",54.6],["Palantir","PLTR","國防 AI",52.6],
- ["邁威爾科技","MRVL","半導體",49.5],["甲骨文","ORCL","AI雲端",48.4],["禮來","LLY","製藥",47.7],
- ["好市多","COST","零售",45.5],["德州儀器","TXN","半導體",44.4],["科林研發","LRCX","半導體設備",43.8],
- ["聯合健康","UNH","醫療保險",43.6],["GE Vernova","GEV","科技",43.3],["應用材料","AMAT","半導體設備",43.2],
- ["Palo Alto Networks","PANW","科技",43],["艾司摩爾","ASML","半導體設備",41.6],["SK hynix","SKHY","科技",41.3]
- ],
- "2026/11/23":[
- ["輝達","NVDA","GPU/CPU",1291.7],["美光科技","MU","記憶體",353.7],["超微半導體","AMD","GPU/CPU",244.9],
- ["Anthropic PBC","ANT","科技",222.7],["蘋果","AAPL","終端裝置",204.5],["特斯拉","TSLA","電動車",181.6],
- ["微軟","MSFT","M7、AI雲端",149.7],["亞馬遜","AMZN","M7、AI雲端",136.1],["博通","AVGO","半導體",128.9],
- ["SpaceX","SPCX","太空",128.2],["Alphabet","GOOGL","M7、AI雲端",125.2],["台積電ADR","TSM","半導體",115.1],
- ["Meta","META","M7、AI雲端",114.2],["SanDisk","SNDK","記憶體",100],["英特爾","INTC","半導體",98.6],
- ["CrowdStrike","CRWD","資安",88.7],["Alphabet","GOOG","M7、AI雲端",87.9],["戴爾","DELL","AI伺服器",54.3],
- ["邁威爾科技","MRVL","半導體",53.4],["Palantir","PLTR","國防 AI",51.1],["Nebius","NBIS","AI雲端",51],
- ["甲骨文","ORCL","AI雲端",46.1],["CoreWeave","CRWV","AI雲端",46],["SK hynix","SKHY","科技",44.7],
- ["Zscaler","ZS","科技",44.1],["聯合健康","UNH","醫療保險",43.5],["應用材料","AMAT","半導體設備",43.2],
- ["禮來","LLY","製藥",40],["Bloom Energy","BE","能源",38.1],["科林研發","LRCX","半導體設備",36.2]
- ],
  "2026/11/24":[
  ["輝達","NVDA","GPU/CPU",600.1],["Anthropic PBC","ANT","科技",256.4],["美光科技","MU","記憶體",246.5],
  ["超微半導體","AMD","GPU/CPU",191.1],["蘋果","AAPL","終端裝置",146.1],["Insmed Incorporated","INSM","醫療",134.3],
@@ -292,16 +268,40 @@ const US_DAILY={
  ["甲骨文","ORCL","AI雲端",16.6],["Bloom Energy","BE","能源",16.4],["Coherent","COHR","光通訊",16]
  ],
  "2026/11/30":[
- ["輝達","NVDA","GPU/CPU",429.3],["美光科技","MU","記憶體",285.9],["蘋果","AAPL","終端裝置",220],
- ["Alphabet","GOOGL","M7、AI雲端",207.6],["微軟","MSFT","M7、AI雲端",196.1],["特斯拉","TSLA","電動車",192.1],
- ["超微半導體","AMD","GPU/CPU",122.1],["亞馬遜","AMZN","M7、AI雲端",118],["博通","AVGO","半導體",115.4],
- ["英特爾","INTC","半導體",74.5],["禮來","LLY","製藥",69.2],["台積電ADR","TSM","半導體",63.2],
- ["Visa","V","支付",58.8],["沃爾瑪","WMT","零售",57.4],["Western Digital","WDC","記憶體",50.2],
- ["邁威爾科技","MRVL","半導體",49.1],["好市多","COST","零售",47.3],["埃克森美孚","XOM","能源",42.7],
- ["Berkshire Hathaway","BRK-B","其他",42.2],["Merck & Company","MRK","醫療",40.8],["Strategy","MSTR","加密貨幣",40.4],
- ["甲骨文","ORCL","AI雲端",39.2],["Cisco Systems","CSCO","通訊",38.4],["高通","QCOM","半導體",38.4],
- ["Johnson & Johnson","JNJ","醫療",37.7],["開拓重工","CAT","工業",37],["科林研發","LRCX","半導體設備",36.6],
- ["希捷","STX","記憶體",35],["萬事達","MA","支付",33.5],["應用材料","AMAT","半導體設備",33.4]
+ ["輝達","NVDA","GPU/CPU",431.5],["Anthropic PBC","ANT","科技",403.1],["美光科技","MU","記憶體",288.2],
+ ["蘋果","AAPL","終端裝置",220.2],["Alphabet","GOOGL","M7、AI雲端",208],["微軟","MSFT","M7、AI雲端",196.3],
+ ["特斯拉","TSLA","電動車",192.6],["Alphabet","GOOG","M7、AI雲端",130.6],["SanDisk","SNDK","記憶體",129.9],
+ ["SpaceX","SPCX","太空",129.6],["Meta","META","M7、AI雲端",122.8],["超微半導體","AMD","GPU/CPU",122.6],
+ ["亞馬遜","AMZN","M7、AI雲端",118.4],["博通","AVGO","半導體",115.7],["Moderna","MRNA","醫療",90.8],
+ ["英特爾","INTC","半導體",74.7],["禮來","LLY","製藥",69.2],["台積電ADR","TSM","半導體",63.4],
+ ["Visa","V","支付",58.8],["沃爾瑪","WMT","零售",57.4],["Bloom Energy","BE","能源",51.6],
+ ["Palantir","PLTR","國防 AI",50.6],["Western Digital","WDC","記憶體",50.3],["Palo Alto Networks","PANW","科技",49.7],
+ ["邁威爾科技","MRVL","半導體",49.4],["好市多","COST","零售",47.3],["埃克森美孚","XOM","能源",42.7],
+ ["Berkshire Hathaway","BRK-B","其他",42.2],["CrowdStrike","CRWD","資安",41.4],["Strategy","MSTR","加密貨幣",40.8]
+ ],
+ "2026/12/01":[
+ ["輝達","NVDA","GPU/CPU",365.1],["美光科技","MU","記憶體",270.9],["Anthropic PBC","ANT","科技",200.3],
+ ["微軟","MSFT","M7、AI雲端",162.8],["亞馬遜","AMZN","M7、AI雲端",149],["特斯拉","TSLA","電動車",148.7],
+ ["超微半導體","AMD","GPU/CPU",138.4],["蘋果","AAPL","終端裝置",135.1],["SanDisk","SNDK","記憶體",129.2],
+ ["Alphabet","GOOGL","M7、AI雲端",125.6],["SpaceX","SPCX","太空",118.2],["Meta","META","M7、AI雲端",96.7],
+ ["Bloom Energy","BE","能源",94.7],["Alphabet","GOOG","M7、AI雲端",90.5],["博通","AVGO","半導體",90.2],
+ ["邁威爾科技","MRVL","半導體",82.2],["英特爾","INTC","半導體",64.5],["禮來","LLY","製藥",56.3],
+ ["台積電ADR","TSM","半導體",52.4],["Palantir","PLTR","國防 AI",49.1],["SharkNinja","SN","消費",46.3],
+ ["Cerebras Systems","CBRS","科技",40],["沃爾瑪","WMT","零售",35.6],["戴爾","DELL","AI伺服器",35.3],
+ ["Nebius","NBIS","AI雲端",30.8],["Palo Alto Networks","PANW","科技",30.8],["好市多","COST","零售",30.7],
+ ["SK hynix","SKHY","科技",29.6],["Lumentum","LITE","光通訊",29.6],["甲骨文","ORCL","AI雲端",29.4]
+ ],
+ "2026/12/02":[
+ ["輝達","NVDA","GPU/CPU",271.9],["美光科技","MU","記憶體",218.4],["Anthropic PBC","ANT","科技",139.8],
+ ["亞馬遜","AMZN","M7、AI雲端",128.2],["SanDisk","SNDK","記憶體",100.5],["超微半導體","AMD","GPU/CPU",92.5],
+ ["特斯拉","TSLA","電動車",91.6],["蘋果","AAPL","終端裝置",83.3],["微軟","MSFT","M7、AI雲端",76.5],
+ ["SpaceX","SPCX","太空",73.4],["邁威爾科技","MRVL","半導體",70.8],["Alphabet","GOOGL","M7、AI雲端",67.5],
+ ["Meta","META","M7、AI雲端",61],["英特爾","INTC","半導體",48.3],["Alphabet","GOOG","M7、AI雲端",43.5],
+ ["博通","AVGO","半導體",42.6],["禮來","LLY","製藥",37.3],["Bloom Energy","BE","能源",34.5],
+ ["台積電ADR","TSM","半導體",28.1],["Palantir","PLTR","國防 AI",25.8],["Lumentum","LITE","光通訊",23.8],
+ ["Snowflake","SNOW","科技",23.8],["CoreWeave","CRWV","AI雲端",22.2],["戴爾","DELL","AI伺服器",21.9],
+ ["甲骨文","ORCL","AI雲端",21.1],["MongoDB","MDB","科技",20.9],["CrowdStrike","CRWD","資安",20.9],
+ ["Moderna","MRNA","醫療",20.8],["Berkshire Hathaway","BRK-B","其他",20.4],["Credo","CRDO","AI硬體",20.2]
  ]
 };
 
