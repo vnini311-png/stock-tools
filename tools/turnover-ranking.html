@@ -85,7 +85,7 @@
 <body>
 <div class="toolbar">
   <a class="backbtn" href="../index.html">&#8592; 返回工具列</a>
-  <div class="ttl">成交值排行榜 Dashboard<span class="sub">台股 2026/12/07 ・ 美股 2026/12/04 ・ Top 30 ・ 含較前日變化</span></div>
+  <div class="ttl">成交值排行榜 Dashboard<span class="sub">台股 2026/12/07 ・ 美股 2026/12/07 ・ Top 30 ・ 含較前日變化</span></div>
   <div class="tabs">
     <button class="tab active" data-mk="tw"><span class="d" style="background:var(--tw)"></span>台股</button>
     <button class="tab" data-mk="us"><span class="d" style="background:var(--us)"></span>美股</button>
@@ -147,11 +147,11 @@
       <div class="rticks" id="raceTicks"></div>
     </div>
     <div class="racearea" id="raceArea"></div>
-    <div class="racehint">拖動上方滑桿即可沿時間軸檢視名次變化；柱長 = 當日成交值，顏色 = 產業。台股 11/30→12/07（6 日）、美股 11/27→12/04（6 日）。</div>
+    <div class="racehint">拖動上方滑桿即可沿時間軸檢視名次變化；柱長 = 當日成交值，顏色 = 產業。台股 11/30→12/07（6 日）、美股 11/30→12/07（6 日）。</div>
   </div>
 </div>
 
-<div class="foot">資料來源：上班族型交易者 APP・成交值排行榜。台股基準 2026-11-30，美股基準 2026-11-27。</div>
+<div class="foot">資料來源：上班族型交易者 APP・成交值排行榜。台股基準 2026-11-30，美股基準 2026-11-30。</div>
 
 <script>
 // 每日快照：要新增一天，於對應市場物件加一筆 "YYYY/MM/DD":[ [名稱,代號,產業,成交值], ... ]
@@ -231,18 +231,6 @@ const TW_DAILY={
  ]
 };
 const US_DAILY={
- "2026/11/27":[
- ["輝達","NVDA","GPU/CPU",279.5],["美光科技","MU","記憶體",174.1],["Anthropic PBC","ANT","科技",132.1],
- ["特斯拉","TSLA","電動車",106.5],["超微半導體","AMD","GPU/CPU",94.8],["SanDisk","SNDK","記憶體",83.6],
- ["蘋果","AAPL","終端裝置",81.3],["Meta","META","M7、AI雲端",70.1],["亞馬遜","AMZN","M7、AI雲端",69.3],
- ["SpaceX","SPCX","太空",68.6],["Alphabet","GOOGL","M7、AI雲端",62.2],["微軟","MSFT","M7、AI雲端",61.6],
- ["博通","AVGO","半導體",53.4],["英特爾","INTC","半導體",44],["Alphabet","GOOG","M7、AI雲端",38.2],
- ["台積電ADR","TSM","半導體",33.5],["戴爾","DELL","AI伺服器",29.3],["Palantir","PLTR","國防 AI",25.9],
- ["邁威爾科技","MRVL","半導體",25.8],["禮來","LLY","製藥",24.5],["SK hynix","SKHY","科技",21],
- ["德州儀器","TXN","半導體",20],["Palo Alto Networks","PANW","科技",19.5],["CrowdStrike","CRWD","資安",19.4],
- ["CoreWeave","CRWV","AI雲端",18.4],["Nebius","NBIS","AI雲端",18.1],["高通","QCOM","半導體",17.5],
- ["甲骨文","ORCL","AI雲端",16.6],["Bloom Energy","BE","能源",16.4],["Coherent","COHR","光通訊",16]
- ],
  "2026/11/30":[
  ["輝達","NVDA","GPU/CPU",431.5],["Anthropic PBC","ANT","科技",403.1],["美光科技","MU","記憶體",288.2],
  ["蘋果","AAPL","終端裝置",220.2],["Alphabet","GOOGL","M7、AI雲端",208],["微軟","MSFT","M7、AI雲端",196.3],
@@ -302,6 +290,18 @@ const US_DAILY={
  ["Bloom Energy","BE","能源",32.9],["CrowdStrike","CRWD","資安",31.3],["Nebius","NBIS","AI雲端",28.6],
  ["GE Vernova","GEV","科技",26.4],["艾司摩爾","ASML","半導體設備",26.3],["好市多","COST","零售",26.3],
  ["Palantir","PLTR","國防 AI",26.2],["CoreWeave","CRWV","AI雲端",25.6],["沃爾瑪","WMT","零售",25.6]
+ ],
+ "2026/12/07":[
+ ["輝達","NVDA","GPU/CPU",426.3],["特斯拉","TSLA","電動車",267.1],["美光科技","MU","記憶體",205.7],
+ ["Anthropic PBC","ANT","科技",125.3],["SpaceX","SPCX","太空",107.4],["SanDisk","SNDK","記憶體",106],
+ ["蘋果","AAPL","終端裝置",103],["Meta","META","M7、AI雲端",100.7],["微軟","MSFT","M7、AI雲端",98.5],
+ ["超微半導體","AMD","GPU/CPU",93.4],["亞馬遜","AMZN","M7、AI雲端",72.5],["Alphabet","GOOGL","M7、AI雲端",69.6],
+ ["台積電ADR","TSM","半導體",69.2],["博通","AVGO","半導體",68.5],["Alphabet","GOOG","M7、AI雲端",47.3],
+ ["英特爾","INTC","半導體",47],["Palo Alto Networks","PANW","科技",42.1],["禮來","LLY","製藥",38.6],
+ ["邁威爾科技","MRVL","半導體",35.4],["甲骨文","ORCL","AI雲端",34.8],["CrowdStrike","CRWD","資安",33.7],
+ ["GE Vernova","GEV","科技",30],["Strategy","MSTR","加密貨幣",28.7],["Bloom Energy","BE","能源",28.7],
+ ["沃爾瑪","WMT","零售",27.5],["艾司摩爾","ASML","半導體設備",27.2],["戴爾","DELL","AI伺服器",27.1],
+ ["AppLovin","APP","軟體",27.1],["Cisco Systems","CSCO","通訊",26.7],["CoreWeave","CRWV","AI雲端",26.3]
  ]
 };
 
